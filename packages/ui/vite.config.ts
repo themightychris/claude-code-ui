@@ -10,6 +10,9 @@ import jetBrainsMono from "@capsizecss/metrics/jetBrainsMono"
 import arial from "@capsizecss/metrics/arial"
 
 export default defineConfig({
+  server: {
+    port: parseInt(process.env.VITE_UI_PORT || '5173')
+  },
   plugins: [
     TanStackRouterVite({
       routesDirectory: "./src/routes",
